@@ -103,7 +103,7 @@ body {
 .header {
   position: fixed;
   inset: 0 0 auto 0;
-  height: 70px;
+  height: 60px;
   display: flex;
   align-items: center;
   z-index: 1000;
@@ -1340,4 +1340,15 @@ body {
   .section {
     padding: 5rem 0;
   }
+}
+:root {
+  --header-height: 60px;
+}
+
+.header {
+  height: var(--header-height);
+}
+
+.nav {
+  inset: var(--header-height) 0 auto 0;
 }
