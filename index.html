@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>ArqStudio - Arquitetura Moderna</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="ArqStudio - Escritório de arquitetura moderna especializado em projetos residenciais, comerciais e interiores."
+  />
+
+  <!-- Fonte moderna (sem frameworks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style/style.css" />
+  <script defer src="script/script.js"></script>
+</head>
+<body>
+  <!-- Pré-loader -->
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Barra de progresso de scroll -->
+  <div id="scroll-progress"></div>
+
+  <!-- Botão voltar ao topo -->
+  <button id="back-to-top" aria-label="Voltar ao topo">
+    ▲
+  </button>
+
+  <!-- Header fixo -->
+  <header class="header" id="topo">
+    <div class="header-inner container">
+      <a href="#hero" class="logo">
+        <span>nt</span>Studio
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#simulador">Simulador</a></li>
+          <li><a href="#comparador">Antes &amp; Depois</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a
+        href="https://wa.me/5599999999999?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento"
+        class="btn btn-whatsapp header-whatsapp"
+        target="_blank"
+        rel="noopener"
+      >
+        WhatsApp
+      </a>
+
+      <!-- Menu mobile -->
+      <button
+        id="btn-mobile"
+        class="btn-mobile"
+        aria-label="Abrir menu"
+        aria-haspopup="true"
+        aria-controls="nav"
+        aria-expanded="false"
+      >
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <div class="hero-text" data-animate="fade-up">
+          <p class="hero-tag">Arquitetura contemporânea &amp; experiências únicas</p>
+          <h1>Transformando ideias em espaços extraordinários</h1>
+          <p class="hero-subtitle">
+            Projetos autorais, soluções inteligentes e estética sofisticada
+            para elevar o padrão dos seus ambientes.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+            <a href="#simulador" class="btn btn-outline">Simular orçamento</a>
+          </div>
+
+          <div class="hero-meta">
+            <span>+120 projetos entregues</span>
+            <span>Atuação em todo o Marajo</span>
+          </div>
+        </div>
+
+        <div class="hero-card" data-animate="fade-left">
+          <div class="hero-card-inner">
+            <h3>Estúdio de Arquitetura Moderna</h3>
+            <p>
+              Integramos design, funcionalidade e tecnologia para criar espaços
+              atemporais, confortáveis e sofisticados.
+            </p>
+            <ul>
+              <li>Arquitetura residencial premium</li>
+              <li>Projetos comerciais &amp; corporativos</li>
+              <li>Interiores personalizados</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divisor curvo -->
+      <div class="section-divider section-divider-bottom"></div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section section-light">
+      <div class="container sobre-grid">
+        <div class="sobre-imagem" data-animate="fade-right">
+          <div class="sobre-img-wrapper">
+            <img
+              data-src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=900&q=80"
+              alt="Equipe de arquitetura moderna"
+              class="lazy-image"
+            />
+          </div>
+          <div class="sobre-badge glass-card">
+            <strong>ArqStudio</strong>
+            <span>Arquitetura &amp; Interiores</span>
+          </div>
+        </div>
+
+        <div class="sobre-texto" data-animate="fade-left">
+          <h2>Sobre o estúdio</h2>
+          <p>
+            A ArqStudio nasceu da visão de criar ambientes que traduzem
+            personalidade, funcionalidade e elegância em cada detalhe.
+          </p>
+          <p>
+            Atuamos de forma integrada desde o conceito até o acompanhamento
+            de obra, garantindo que cada projeto seja único, eficiente e
+            alinhado ao estilo de vida dos nossos clientes.
+          </p>
+
+          <div class="sobre-contadores">
+            <div class="contador">
+              <span class="contador-numero" data-target="10">0</span>
+              <span class="contador-label">anos de experiência</span>
+            </div>
+            <div class="contador">
+              <span class="contador-numero" data-target="120">0</span>
+              <span class="contador-label">projetos concluídos</span>
+            </div>
+            <div class="contador">
+              <span class="contador-numero" data-target="18">0</span>
+              <span class="contador-label">cidades atendidas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="section section-dark">
+      <div class="section-divider section-divider-top"></div>
+      <div class="container">
+        <header class="section-header" data-animate="fade-up">
+          <h2>Serviços</h2>
+          <p>
+            Soluções completas em arquitetura contemporânea com foco em
+            performance, conforto e estética.
+          </p>
+        </header>
+
+        <div class="servicos-grid">
+          <article class="card-servico" data-animate="fade-up">
+            <div class="card-icon">
+              <span>R</span>
+            </div>
+            <h3>Arquitetura Residencial</h3>
+            <p>
+              Projetos personalizados que valorizam iluminação natural,
+              integração de ambientes e conforto no dia a dia.
+            </p>
+          </article>
+
+          <article class="card-servico" data-animate="fade-up">
+            <div class="card-icon">
+              <span>C</span>
+            </div>
+            <h3>Arquitetura Comercial</h3>
+            <p>
+              Espaços comerciais que conectam marca, experiência do cliente e
+              eficiência operacional.
+            </p>
+          </article>
+
+          <article class="card-servico" data-animate="fade-up">
+            <div class="card-icon">
+              <span>I</span>
+            </div>
+            <h3>Interiores</h3>
+            <p>
+              Design de interiores contemporâneo, com curadoria de mobiliário,
+              iluminação e acabamentos premium.
+            </p>
+          </article>
+
+          <article class="card-servico" data-animate="fade-up">
+            <div class="card-icon">
+              <span>3D</span>
+            </div>
+            <h3>Maquetes 3D &amp; Imagens Realistas</h3>
+            <p>
+              Visualize seu projeto em 3D com imagens realistas antes da
+              execução, reduzindo dúvidas e retrabalhos.
+            </p>
+          </article>
+        </div>
+      </div>
+      <div class="section-divider section-divider-bottom"></div>
+    </section>
+
+    <!-- PROJETOS / PORTFÓLIO -->
+    <section id="projetos" class="section section-light">
+      <div class="container">
+        <header class="section-header" data-animate="fade-up">
+          <h2>Projetos em destaque</h2>
+          <p>
+            Uma seleção de projetos que traduzem nossa forma de pensar
+            arquitetura: funcional, humana e sofisticada.
+          </p>
+        </header>
+
+        <!-- Filtros -->
+        <div class="portfolio-filters" data-animate="fade-up">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="residencial">Residenciais</button>
+          <button class="filter-btn" data-filter="comercial">Comerciais</button>
+          <button class="filter-btn" data-filter="interiores">Interiores</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="portfolio-grid">
+          <article
+            class="portfolio-item"
+            data-category="residencial"
+            data-title="Casa Horizonte"
+            data-description="Residência contemporânea com volumetria marcante, integração total entre área social e externa."
+            data-animate="fade-up"
+          >
+            <div class="portfolio-img-wrapper">
+              <img
+                data-src="https://images.unsplash.com/photo-1502672023488-70e25813eb80?auto=format&fit=crop&w=900&q=80"
+                alt="Projeto residencial moderno"
+                class="lazy-image"
+              />
+              <div class="portfolio-overlay">
+                <h3>Casa Horizonte</h3>
+                <span>Residencial</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-item"
+            data-category="comercial"
+            data-title="Lounge Office"
+            data-description="Escritório corporativo com conceito aberto, acústica planejada e estética minimalista."
+            data-animate="fade-up"
+          >
+            <div class="portfolio-img-wrapper">
+              <img
+                data-src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+                alt="Projeto comercial moderno"
+                class="lazy-image"
+              />
+              <div class="portfolio-overlay">
+                <h3>Lounge Office</h3>
+                <span>Comercial</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-item"
+            data-category="interiores"
+            data-title="Apartamento Lumière"
+            data-description="Interiores com iluminação cênica, texturas naturais e marcenaria sob medida."
+            data-animate="fade-up"
+          >
+            <div class="portfolio-img-wrapper">
+              <img
+                data-src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+                alt="Projeto de interiores sofisticado"
+                class="lazy-image"
+              />
+              <div class="portfolio-overlay">
+                <h3>Apartamento Lumière</h3>
+                <span>Interiores</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-item"
+            data-category="residencial"
+            data-title="Casa Terra"
+            data-description="Residência térrea com integração total ao paisagismo e materiais naturais."
+            data-animate="fade-up"
+          >
+            <div class="portfolio-img-wrapper">
+              <img
+                data-src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=900&q=80"
+                alt="Casa térrea moderna"
+                class="lazy-image"
+              />
+              <div class="portfolio-overlay">
+                <h3>Casa Terra</h3>
+                <span>Residencial</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-item"
+            data-category="comercial"
+            data-title="Café Urbano"
+            data-description="Ambiente comercial aconchegante, com estética industrial e conforto acústico."
+            data-animate="fade-up"
+          >
+            <div class="portfolio-img-wrapper">
+              <img
+                data-src="https://images.unsplash.com/photo-1496307042754-94aa4b4f9dc4?auto=format&fit=crop&w=900&q=80"
+                alt="Projeto de café moderno"
+                class="lazy-image"
+              />
+              <div class="portfolio-overlay">
+                <h3>Café Urbano</h3>
+                <span>Comercial</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-item"
+            data-category="interiores"
+            data-title="Loft Industrial"
+            data-description="Loft com pé-direito duplo, estrutura aparente e mobiliário sob medida."
+            data-animate="fade-up"
+          >
+            <div class="portfolio-img-wrapper">
+              <img
+                data-src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=900&q=80"
+                alt="Loft industrial"
+                class="lazy-image"
+              />
+              <div class="portfolio-overlay">
+                <h3>Loft Industrial</h3>
+                <span>Interiores</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal de projetos -->
+    <div id="portfolio-modal" class="modal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-content glass-card">
+        <button class="modal-close" aria-label="Fechar modal">&times;</button>
+        <img src="" alt="" id="modal-image" />
+        <div class="modal-text">
+          <h3 id="modal-title"></h3>
+          <p id="modal-description"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIMULADOR DE ORÇAMENTO -->
+    <section id="simulador" class="section section-dark">
+      <div class="section-divider section-divider-top"></div>
+      <div class="container simulador-grid">
+        <div class="simulador-texto" data-animate="fade-right">
+          <h2>Simulador de orçamento</h2>
+          <p>
+            Faça uma estimativa rápida do investimento necessário para o seu
+            projeto. O valor final pode variar conforme nível de detalhamento
+            e complexidade.
+          </p>
+          <p class="simulador-obs">
+            Após a simulação, fale com nossa equipe via WhatsApp para receber
+            uma proposta personalizada.
+          </p>
+        </div>
+
+        <div class="simulador-card glass-card" data-animate="fade-left">
+          <form id="simulador-form">
+            <div class="form-group">
+              <label for="metragem">Metragem aproximada (m²)</label>
+              <input
+                type="number"
+                id="metragem"
+                min="10"
+                step="5"
+                placeholder="Ex: 120"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="tipo-projeto">Tipo de projeto</label>
+              <select id="tipo-projeto" required>
+                <option value="">Selecione</option>
+                <option value="residencial">Residencial</option>
+                <option value="comercial">Comercial</option>
+                <option value="interiores">Interiores</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="acabamento">Nível de acabamento</label>
+              <select id="acabamento" required>
+                <option value="">Selecione</option>
+                <option value="essencial">Essencial</option>
+                <option value="intermediario">Intermediário</option>
+                <option value="premium">Premium</option>
+              </select>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <input type="checkbox" id="consultoria" />
+              <label for="consultoria">Incluir consultoria em obra</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Calcular orçamento
+            </button>
+          </form>
+
+          <div id="simulador-resultado" class="simulador-resultado">
+            <p class="label">Estimativa de investimento:</p>
+            <p class="valor" id="resultado-valor">R$ 0,00</p>
+            <p class="range" id="resultado-range"></p>
+          </div>
+        </div>
+      </div>
+      <div class="section-divider section-divider-bottom"></div>
+    </section>
+
+    <!-- COMPARADOR ANTES / DEPOIS -->
+    <section id="comparador" class="section section-light">
+      <div class="container comparador-container">
+        <header class="section-header" data-animate="fade-up">
+          <h2>Antes &amp; Depois</h2>
+          <p>
+            Arraste o controle para ver a transformação completa de um dos
+            nossos projetos.
+          </p>
+        </header>
+
+        <div class="comparador-wrapper" data-animate="fade-up">
+          <div class="comparador-imagens">
+            <img
+              data-src="https://www.historiasdecasa.com.br/wp-content/uploads/2022/07/07-decoracao-casa-antiga-Carla-Historias-de-Casa-Westwing.jpg"
+              alt="Ambiente antes da reforma"
+              class="lazy-image comparador-img comparador-before"
+            />
+            <img
+              data-src="https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=1200&q=80"
+              alt="Ambiente depois da reforma"
+              class="lazy-image comparador-img comparador-after"
+              id="comparador-after-img"
+            />
+          </div>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            id="compare-slider"
+            aria-label="Controle de comparação antes e depois"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="section section-dark cta-section">
+      <div class="section-divider section-divider-top"></div>
+      <div class="container cta-content" data-animate="fade-up">
+        <div class="cta-text">
+          <h2>Pronto para transformar seu espaço?</h2>
+          <p>
+            Envie uma mensagem agora mesmo e agende uma consultoria com nosso
+            time de arquitetura.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a
+            href="https://wa.me/5599999999999?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento"
+            class="btn btn-whatsapp btn-large"
+            target="_blank"
+            rel="noopener"
+          >
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="section-divider section-divider-bottom"></div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section section-light">
+      <div class="container contato-grid">
+        <div class="contato-info" data-animate="fade-right">
+          <h2>Contato</h2>
+          <p>
+            Conte-nos sobre o seu projeto. Vamos criar juntos um espaço
+            extraordinário.
+          </p>
+          <ul class="contato-lista">
+            <li><strong>E-mail:</strong> contato@arqstudio.com</li>
+            <li><strong>Telefone:</strong> (11) 0000-0000</li>
+            <li><strong>Endereço:</strong> São Paulo - SP</li>
+          </ul>
+        </div>
+
+        <div class="contato-cta glass-card" data-animate="fade-left">
+          <h3>Atendimento rápido pelo WhatsApp</h3>
+          <p>
+            Clique no botão abaixo para iniciar a conversa com nossa equipe.
+            A mensagem será preenchida automaticamente.
+          </p>
+          <a
+            href="https://wa.me/5599999999999?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento"
+            class="btn btn-primary btn-full"
+            target="_blank"
+            rel="noopener"
+          >
+            Iniciar conversa
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botão WhatsApp flutuante -->
+  <a
+    href="https://wa.me/5599999999999?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento"
+    class="whatsapp-floating"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contato via WhatsApp"
+  >
+    <img src="https://img.cdndsgni.com/preview/10000484.jpg" alt="logo zap">
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="ano-atual"></span> ArqStudio Arquitetura. Todos os direitos reservados.</p>
+      <p class="footer-mini">
+        Layout conceito. Substitua telefone e e-mail pelos dados reais do seu estúdio.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
